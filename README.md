@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Ankita7033/Leetcode_solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Ankita7033/Leetcode_solution/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0605-can-place-flowers](https://github.com/Ankita7033/Leetcode_solution/tree/master/0605-can-place-flowers) |
+| [0645-set-mismatch](https://github.com/Ankita7033/Leetcode_solution/tree/master/0645-set-mismatch) |
 | [0705-design-hashset](https://github.com/Ankita7033/Leetcode_solution/tree/master/0705-design-hashset) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Ankita7033/Leetcode_solution/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0821-shortest-distance-to-a-character](https://github.com/Ankita7033/Leetcode_solution/tree/master/0821-shortest-distance-to-a-character) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/Ankita7033/Leetcode_solution/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/Ankita7033/Leetcode_solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Ankita7033/Leetcode_solution/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0645-set-mismatch](https://github.com/Ankita7033/Leetcode_solution/tree/master/0645-set-mismatch) |
 | [0705-design-hashset](https://github.com/Ankita7033/Leetcode_solution/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/Ankita7033/Leetcode_solution/tree/master/0771-jewels-and-stones) |
 | [0888-fair-candy-swap](https://github.com/Ankita7033/Leetcode_solution/tree/master/0888-fair-candy-swap) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/Ankita7033/Leetcode_solution/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Ankita7033/Leetcode_solution/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/Ankita7033/Leetcode_solution/tree/master/0594-longest-harmonious-subsequence) |
+| [0645-set-mismatch](https://github.com/Ankita7033/Leetcode_solution/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Ankita7033/Leetcode_solution/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0888-fair-candy-swap](https://github.com/Ankita7033/Leetcode_solution/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/Ankita7033/Leetcode_solution/tree/master/0905-sort-array-by-parity) |
@@ -308,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Ankita7033/Leetcode_solution/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Ankita7033/Leetcode_solution/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/Ankita7033/Leetcode_solution/tree/master/0461-hamming-distance) |
+| [0645-set-mismatch](https://github.com/Ankita7033/Leetcode_solution/tree/master/0645-set-mismatch) |
 ## Linked List
 |  |
 | ------- |
